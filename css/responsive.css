@@ -1,0 +1,144 @@
+@media screen and (max-width:700px) {
+header {
+   z-index: auto;
+   position: static;
+   height: 55vh;
+}
+.hero {
+    height: 140vh;
+}
+.content {
+   flex-direction: column;
+   text-align: center;             
+}
+.content .menu ul {
+  flex-direction: column;
+}
+.hero .item1 {
+   flex-direction: column;
+}
+.hero .item1 .txt1 .text2 {
+    width: 250px;
+}
+.section2 .account {
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 50px;
+    margin-left: -70px;
+ }
+ .item2 {
+    flex-direction: column;
+  
+ }
+.item2 .txt2 {
+    width: 350px;
+    margin-top: 80px;
+    margin-left: 60px;
+}
+.section3 {
+    margin-top: 500px;
+    height: 140vh;
+}
+.section3 .item3 {
+    flex-direction: column;
+ }
+ .section4 {
+    margin-bottom: 30px;
+ }
+ .section4 .item4 {
+    grid-template-areas: 'Part1' 
+    'Part2'
+    'Part3'
+    'Part4';
+ }
+ .section5 {
+    height: 215vh;
+ }
+ .section5 .image4 {
+     grid-template-areas: 'im1'
+      'im2'
+      'im3'
+      'im4'
+      'im5'
+      'im6';
+ }
+.section6 .item5 {
+  flex-direction: column;
+}
+.section6 .form input {
+    width: 100%;
+}
+footer {
+    margin-top: 240px;
+}
+}
+
+@media screen and (max-width:990px) and ( min-width:701px) {
+    header {
+   z-index: auto;
+   position: static;
+   height: 55vh;
+}
+.content {
+   flex-direction: column;
+   text-align: center;             
+}
+.content .menu ul {
+  flex-direction: column;
+}
+.hero {
+    height: 140vh;
+}
+.hero .item1 {
+   flex-direction: column;
+}
+.hero .item1 .txt1 .text2 {
+    width: 250px;
+}
+.section2 {
+    margin-top: -250px;
+}
+.section2 .account {
+    flex-direction: column;
+    gap: 25px;
+    margin-top: 350px;
+    margin-left: -80px;
+ }
+ .item2 {
+    flex-direction: column;
+ }
+.item2 .txt2 {
+    width: 350px;
+    margin-top: 80px;
+}
+.section3 {
+    margin-top: 500px;
+    height: 140vh;
+}
+.section3 .item3 {
+    flex-direction: column;
+ }
+ .section4 .item4 {
+    grid-template-areas: 'Part1' 
+    'Part2'
+    'Part3'
+    'Part4';
+ }
+ .section5 {
+    height: 115vh;
+ }
+ .section5 .image4 {
+     grid-template-areas: 'im1 im2'
+      'im3 im4'
+      'im5 im6';
+ }
+.section6 .item5 {
+  flex-direction: column;
+}
+.section6 .form input {
+    width: 100%;
+}
+footer {
+    margin-top: 240px;
+}
+}
